@@ -26,7 +26,7 @@ def parse_arguments():
     parser.add_argument('-c', '--n_cpus', help='number of CPUs that should be used', type=int, default=mp.cpu_count())
     parser.add_argument('-r', '--r_0_max', help='maximum range', type=int, default=200)
     parser.add_argument('-n', '--n_steps', help='number of steps in range interval', type=int)
-    parser.add_argument('-h', '--shift', help='toggle to incorporate shift', type=bool, default=True)
+    parser.add_argument('-g', '--shift', help='toggle to incorporate shift', type=bool, default=True)
     parser.add_argument('-s', '--save_path', help='path to ',
                         default=str(Path(__file__).parent.absolute() / 'integral_lookup_tables'))
 
